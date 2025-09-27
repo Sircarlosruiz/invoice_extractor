@@ -1,0 +1,35 @@
+{
+  "issuer": {
+    "nombre": "Example Business Name or Business Owner",
+    "ruc_nit": null
+  },
+  "invoice_num": "123456",
+  "date": "2020-08-19",
+  "coin": null,
+  "subtotal": 600.0,
+  "taxes": null,
+  "total": 500.0,
+  "items": [
+    {
+      "description": "Service Example of service in industry",
+      "quantity": 4.0,
+      "unit_price": 25.0,
+      "amount": 100.0
+    },
+    {
+      "description": "Product Example of product in industry",
+      "quantity": 1.0,
+      "unit_price": 500.0,
+      "amount": 500.0
+    },
+    {
+      "description": "Discount Example of discount in industry",
+      "quantity": 1.0,
+      "unit_price": -100.0,
+      "amount": -100.0
+    }
+  ],
+  "sender_address": "123 Example Business Address, Boston, MA 02135",
+  "customer_address": "456 Example Customer Address, Boston, MA‘02135",
+  "observations": "Provide a concise, professional description of the services, product, and discount listed above."
+}

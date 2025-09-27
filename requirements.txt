@@ -1,0 +1,9 @@
+pytesseract
+Pillow
+pdf2image
+openai>=1.43.0
+python-dotenv
+psycopg2-binary
+tqdm
+PyPDF2
+
